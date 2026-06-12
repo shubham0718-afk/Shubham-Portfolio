@@ -1,0 +1,102 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>SHUBHAM</title> 
+<link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+<nav> 
+<div class="logo">SHUBHAM</div> 
+ 
+    <input type="checkbox" id="menu-toggle"> 
+    <label for="menu-toggle" class="hamburger"> 
+      <span></span> 
+      <span></span> 
+      <span></span> 
+    </label> 
+ 
+    <ul class="nav-links"> 
+      <li><a href="#home">Home</a></li> 
+      <li><a href="#about">About Us</a></li> 
+      <li><a href="#services">Services</a></li> 
+      <li><a href="#contact">Contact</a></li> 
+    </ul> 
+ 
+    <button class="contact-btn">contact me</button> 
+  </nav> 
+ 
+  <div class="home-section" id="home"> 
+    <div class="home-content"> 
+      <p class="home-greeting">Hello, I'm</p> 
+      <h1 class="home-name">Shubham Shingne</h1> 
+      <h2 class="home-profession">Full Stack Developer <span>| MERN 
+Stack</span></h2> 
+      <p class="home-description"> 
+        I am a passionate Diploma student learning to build modern, responsive web 
+        applications using React, MongoDB, Express, and Node.js. I love turning 
+        ideas into real digital experiences. 
+      </p> 
+      <div class="home-buttons"> 
+        <a href="#contact"><button class="btn-primary">Hire Me</button></a> 
+        <a href="#about"><button class="btn-secondary">About Me</button></a> 
+      </div> 
+    </div> 
+  </div> 
+ 
+  <div class="about-section" id="about"> 
+    <div class="profile-img-wrapper"> 
+      <div class="profile-circle"> 
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"> 
+          <circle cx="50" cy="35" r="22" fill="#aaa"/> 
+          <ellipse cx="50" cy="85" rx="35" ry="25" fill="#aaa"/> 
+        </svg> 
+      </div> 
+    </div> 
+    <div class="about-content"> 
+      <h1>About <span>Me</span></h1> 
+      <p> 
+        Hello! My name is Shubham Shingne. I am a Diploma student and currently 
+        learning MERN STACK by using React, MongoDB, Express, and Node.js. 
+      </p> 
+      <p> 
+        I enjoy building responsive and user-friendly websites while continuously 
+        expanding my knowledge in programming and software development. 
+        My goal is to grow as a full-stack developer and create innovative digital 
+        solutions that make a positive impact. 
+      </p> 
+      <button class="read-btn">Read More</button> 
+    </div> 
+  </div> 
+ 
+  <div id="contact"> 
+    <h1>Contact Me</h1> 
+    <form action="./submit.html" method="POST"> 
+      <div> 
+        <label for="name">Your Name</label> 
+        <input type="text" id="name" name="name" placeholder="Enter your name"> 
+      </div> 
+      <div> 
+        <label for="email">Your Email</label> 
+        <input type="email" id="email" name="email" placeholder="Enter your email"> 
+      </div> 
+      <div> 
+        <label for="phone">Your Phone</label> 
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone 
+number"> 
+      </div> 
+      <div> 
+        <label for="subject">Subject</label> 
+        <input type="text" id="subject" name="subject" placeholder="Enter subject"> 
+      </div> 
+      <div> 
+        <label for="message">Message</label> 
+        <textarea id="message" name="message" placeholder="Write your message 
+here..."></textarea> 
+</div> 
+<button type="submit">Contact Me</button> 
+</form> 
+</div> 
+</body> 
+</html> 
